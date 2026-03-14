@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+
+    <header>
+        <h1>WELCOME TO PHOENIX HOSPITAL</h1>
+    </header>
+    <link rel="stylesheet" href="style.css">
+    <body>
+    <header>
+        <nav>
+            
+            <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+            <ul id="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="appointment.html" onclick="showTab('appointmentsTab')">Appointments</a></li>
+                <li><a href="medical_records.html" onclick="showTab('recordsTab')">Medical Records</a></li>
+                
+                 
+            </ul>
+        </nav>
+    </header>
+
+
+         <h2>Welcome</h2>
+        <p>
+            <label for="pages">Choose Role</label>
+            <select name="pages" onchange="window.location.href=this.value">
+                <option value="">Supervisor</option>
+                <option value="doctor.html">Doctor</option>
+                <option value="patient.html">Patient</option>
+            </select>
+        </p>
+    </div>
+    <script>function toggleMenu() {
+    const nav = document.getElementById("nav-links");
+    nav.classList.toggle("show");
+}
+</script>
+</body>
+</html>

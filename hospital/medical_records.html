@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medical Records</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Medical Records</h1>
+    </header>
+
+    <div class="container">
+        <form id="recordForm" onsubmit="addRecord(event)">
+            <input type="text" id="diagnosis" placeholder="Diagnosis" required>
+            <input type="text" id="prescription" placeholder="Prescription" required>
+            <button type="submit">Add Record</button>
+        </form>
+
+        <h3>Records</h3>
+        <ul id="recordList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

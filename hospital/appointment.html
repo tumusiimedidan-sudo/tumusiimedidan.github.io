@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Appointments</h1>
+    </header>
+<form method="POST" action="appointment.php"></form>
+    <div class="container">
+        <form id="appointmentForm" onsubmit="bookAppointment(event)">
+            <label>Select Doctor:</label>
+            <select id="doctor">
+                <option value="">--Select--</option>
+                <option>Dr. John Doe</option>
+                <option>Dr. Jane Smith</option>
+            </select>
+
+            <label>Select Date & Time:</label>
+            <input type="datetime-local" id="datetime" required>
+
+            <button type="submit">Book Appointment</button>
+        </form>
+
+        <h3>Your Appointments</h3>
+        <ul id="appointmentList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
